@@ -17,6 +17,37 @@ As an independent musician, SkyFace continues to build his career through consis
 Latest release
 
 In 2026, SkyFace released the single “Let Me Be”, marking his first official release following the NOFACE NOCASE EP. The song continues his exploration of melodic Afrobeats, combining reflective lyricism with contemporary African production. Centered on themes of self-worth, inner peace, and personal freedom, Let Me Be reflects SkyFace’s evolving artistic direction while reinforcing his commitment to authentic storytelling. Released independently, the single represents another milestone in his growing discography and further establishes his presence within Nigeria’s emerging Afrobeats scene.!
+
+
+# 🎧Discography
+
+ | Title | Year | Listen
+
+
+1  LET ME BE | 2026 | 
+
+2  NOFACE NOCASE EP | 2025 | 
+
+3  BOTHER ME |2024| 
+
+4  Fine Girl | 2023 | 
+
+5  God Abeg | 2023 | 
+
+6  Time No Dey | 2025 |
+
+7  Cruise | 2021 | Play 
+
+8  Dey With Me | 2026 | 
+
+9  Call | 2021 | 
+
+10  Gberede | 2023 | 
+
+11  No Love | 2026 | 
+
+12  Mixtape | 2025 | 
+
 [![alt](url)](https://www.wiki.name.ng/wp-content/uploads/2026/08/Last-Thursday-was-a-whole-vibe-%F0%9F%94%A5The-talent.-The-energy.-The-crowd.-The-unforgettable-performan-768x1024.webp)
 
 https://www.wiki.name.ng/artist/skyface/
